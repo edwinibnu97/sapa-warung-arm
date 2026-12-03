@@ -1,0 +1,2 @@
+cyberwave==0.7.6
+PySocks>=1.7.1
