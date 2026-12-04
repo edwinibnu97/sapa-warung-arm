@@ -9,7 +9,7 @@ Indonesian shops (*warung*).
 > "Masukkan mie ke kantong" → the Mie can goes into the bag.
 > "Ambil gula" → same for Gula.
 
-Demo video: *(link added after upload)*
+Demo video: https://youtu.be/x6H41tB-b6o
 
 ## How it works
 
